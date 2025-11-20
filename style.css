@@ -112,5 +112,16 @@ a:hover {
   color: #fff !important;
   font-weight: 500;
 }
+#certifications .list-group-item strong {
+  color: #fff !important;      
+  font-weight: 600;
+}
+
+#certifications .list-group-item .text-secondary {
+  color: #ccc !important;       
+  font-weight: 500;
+}
+
+
 
 
