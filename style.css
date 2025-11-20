@@ -108,3 +108,9 @@ a {
 a:hover {
   text-decoration: underline;
 }
+#certifications .text-secondary {
+  color: #fff !important;
+  font-weight: 500;
+}
+
+
